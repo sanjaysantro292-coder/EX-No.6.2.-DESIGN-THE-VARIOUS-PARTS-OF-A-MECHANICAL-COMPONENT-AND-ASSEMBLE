@@ -1,5 +1,5 @@
 # EX No.6.2.DESIGN THE VARIOUS PARTS OF A MECHANICAL COMPONENT AND ASSEMBLE
-## DATE:
+## DATE:23-11-2026
 
 ## AIM: 
 To Design the various parts of a mechanical component and assemble it using a bottom-up approach then convert it into the orthographic view
@@ -24,30 +24,64 @@ The inserted elements update with changes to the original design
 Select the objects to modify then specify the distance or angle. Use set pivot to reposition the manipulator
 
 ## PROCEDURE:
-### STEP 1: 
- Identifying the given model.
+1. Open Autodesk Fusion 360 and create a new design. Set the units to millimetres (mm).
 
-### STEP 2: Importing the components.
-Firstly, we import all the necessary parts into the assembly project. Here, we use Finger, gear linkage, Secondary Linkage, Base. For, Importing the components into the project, we use the insert derive option in the Insert>Insert Derive.
+2. Select the XY Plane and click on Create Sketch to start designing the chair.
+3. Select the Rectangle Tool and draw the rectangular seat according to the given dimensions. Use the Dimension Tool (D) to specify the required measurements.   
 
-### STEP 3: 
-We place the base model onto the X-Y plane.
 
-### STEP 4: Aligning the components
-Then we align the imported, Gear linkage model, in its respective slot of the base.
-For aligning the component onto the base, we use the align option, available in Modify>Align.
-For aligning the component onto the base, we first select the “from” coordinates then we select the “To” coordinates in the given base model. At first, the model might not align properly, so, we use the flip option to bring the component to the desired position.
+4. Select the Rectangle Tool and draw the rectangular seat according to the given dimensions. Use the Dimension Tool (D) to specify the required measurements.
+   
+5. Click Finish Sketch and use the Extrude Tool (E) to give thickness to the seat (6 mm).
 
-### STEP 5: 
-We follow the same steps for aligning the components onto their respective      slots on the base component.
+
+
+
+
+6. Create another sketch on the bottom surface of the seat. Use the Rectangle Tool to draw the positions of the four chair legs.
+
+
+
+
+7. Use the Extrude Tool to extend the four rectangular profiles downwards to form the chair legs. Maintain the required leg height of 40 mm as indicated in the drawing.
+
+8. To create the rear supporting legs, select the side plane and use the Line Tool to draw the inclined back-leg profile according to the given side view.
+
+9. Use the Extrude Tool to give thickness to the rear supporting legs. Ensure that the rear legs extend upwards to support the backrest.
+
+10. Select the backrest area and create a sketch using the Rectangle Tool to draw the two horizontal supporting bars.
+
+11. Use the Extrude Tool to provide thickness to both horizontal bars and position them between the two rear supporting legs.
+
+12. Use the Fillet Tool to round the top edges of the backrest supporting legs as indicated by the R2 and R3 dimensions in the drawing.
+
+    
+
+    
+
+13. Check the alignment and positioning of all the components. Use the Move/Copy Tool if any adjustment is required.
+
+14. Use the Combine Tool with the Join operation, if the components need to be combined into a single body.
+
+15. Select the Isometric View to inspect the completed 3D chair model.
+
+16. Save the design with a suitable file name.
 
 ### Note: 
 If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
 
 ## INPUT: 
-![image](https://user-images.githubusercontent.com/113594316/199641859-1ebade5e-7bb4-4047-aa4b-89ae1d934ba0.png)
+
+<img width="1920" height="1080" alt="Screenshot (59)" src="https://github.com/user-attachments/assets/3567aa20-b7e3-4d43-b0da-5d3b5decbab9" />
+
+
 
 ## OUTPUT:
+
+
+<img width="1920" height="1080" alt="Screenshot (58)" src="https://github.com/user-attachments/assets/a096f07a-29a3-48aa-91c5-132485ebdbda" />
+
+
 
 ## RESULT:
 Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
